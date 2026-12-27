@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 230" width="880" height="230" font-family="-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<rect width="880" height="230" fill="#ffffff"/>
+<text x="440" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2d3d">Vultr 支付宝充值：6 步</text>
+<rect x="20" y="60" width="128" height="110" rx="10" fill="#f4f7fb" stroke="#2b6cb0" stroke-width="2"/>
+<circle cx="84.0" cy="86" r="14" fill="#2b6cb0"/><text x="84.0" y="91" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">1</text>
+<text x="84.0" y="126" text-anchor="middle" font-size="14" fill="#1f2d3d">点顶栏的</text>
+<text x="84.0" y="148" text-anchor="middle" font-size="14" fill="#1f2d3d">组织名</text>
+<path d="M150 115 l12 0" stroke="#8a94a3" stroke-width="2"/><path d="M162 115 l-6 -5 l0 10 z" fill="#8a94a3"/>
+<rect x="164" y="60" width="128" height="110" rx="10" fill="#f4f7fb" stroke="#2b6cb0" stroke-width="2"/>
+<circle cx="228.0" cy="86" r="14" fill="#2b6cb0"/><text x="228.0" y="91" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">2</text>
+<text x="228.0" y="126" text-anchor="middle" font-size="14" fill="#1f2d3d">Billing 下</text>
+<text x="228.0" y="148" text-anchor="middle" font-size="14" fill="#1f2d3d">Make a Payment</text>
+<path d="M294 115 l12 0" stroke="#8a94a3" stroke-width="2"/><path d="M306 115 l-6 -5 l0 10 z" fill="#8a94a3"/>
+<rect x="308" y="60" width="128" height="110" rx="10" fill="#f4f7fb" stroke="#2b6cb0" stroke-width="2"/>
+<circle cx="372.0" cy="86" r="14" fill="#2b6cb0"/><text x="372.0" y="91" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">3</text>
+<text x="372.0" y="126" text-anchor="middle" font-size="14" fill="#1f2d3d">左边选</text>
+<text x="372.0" y="148" text-anchor="middle" font-size="14" fill="#1f2d3d">Alipay</text>
+<path d="M438 115 l12 0" stroke="#8a94a3" stroke-width="2"/><path d="M450 115 l-6 -5 l0 10 z" fill="#8a94a3"/>
+<rect x="452" y="60" width="128" height="110" rx="10" fill="#f4f7fb" stroke="#2b6cb0" stroke-width="2"/>
+<circle cx="516.0" cy="86" r="14" fill="#2b6cb0"/><text x="516.0" y="91" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">4</text>
+<text x="516.0" y="126" text-anchor="middle" font-size="14" fill="#1f2d3d">选金额</text>
+<text x="516.0" y="148" text-anchor="middle" font-size="14" fill="#1f2d3d">或填 Other</text>
+<path d="M582 115 l12 0" stroke="#8a94a3" stroke-width="2"/><path d="M594 115 l-6 -5 l0 10 z" fill="#8a94a3"/>
+<rect x="596" y="60" width="128" height="110" rx="10" fill="#f4f7fb" stroke="#2b6cb0" stroke-width="2"/>
+<circle cx="660.0" cy="86" r="14" fill="#2b6cb0"/><text x="660.0" y="91" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">5</text>
+<text x="660.0" y="126" text-anchor="middle" font-size="14" fill="#1f2d3d">点 Pay</text>
+<text x="660.0" y="148" text-anchor="middle" font-size="14" fill="#1f2d3d">with Alipay</text>
+<path d="M726 115 l12 0" stroke="#8a94a3" stroke-width="2"/><path d="M738 115 l-6 -5 l0 10 z" fill="#8a94a3"/>
+<rect x="740" y="60" width="128" height="110" rx="10" fill="#f4f7fb" stroke="#2b6cb0" stroke-width="2"/>
+<circle cx="804.0" cy="86" r="14" fill="#2b6cb0"/><text x="804.0" y="91" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">6</text>
+<text x="804.0" y="126" text-anchor="middle" font-size="14" fill="#1f2d3d">登录支付宝</text>
+<text x="804.0" y="148" text-anchor="middle" font-size="14" fill="#1f2d3d">付款</text>
+<text x="440" y="210" text-anchor="middle" font-size="13" fill="#8a94a3">示意图。还没有付款方式的，第 4 步前要先填姓名和账单地址；充进去的钱不退。</text></svg>

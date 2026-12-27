@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 296" width="880" height="296" font-family="-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<rect width="880" height="296" fill="#ffffff"/>
+<text x="440" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2d3d">不想再花钱了：关机、删除、关账号的区别</text>
+<rect x="30" y="56" width="820" height="52" rx="8" fill="#f4f7fb" stroke="#c2410c" stroke-width="2"/>
+<text x="52" y="88" font-size="17" font-weight="700" fill="#c2410c">关机（Stop）</text>
+<text x="250" y="88" font-size="16" font-weight="700" fill="#1f2d3d">照样按小时扣费</text>
+<text x="520" y="88" font-size="15" fill="#4a5563">CPU、内存、硬盘、IP 还给你留着</text>
+<rect x="30" y="118" width="820" height="52" rx="8" fill="#f4f7fb" stroke="#1a7f37" stroke-width="2"/>
+<text x="52" y="150" font-size="17" font-weight="700" fill="#1a7f37">删除（Destroy）</text>
+<text x="250" y="150" font-size="16" font-weight="700" fill="#1f2d3d">从删除那一刻停止计费</text>
+<text x="520" y="150" font-size="15" fill="#4a5563">硬盘数据一起删掉，先备份</text>
+<rect x="30" y="180" width="820" height="52" rx="8" fill="#f4f7fb" stroke="#2b6cb0" stroke-width="2"/>
+<text x="52" y="212" font-size="17" font-weight="700" fill="#2b6cb0">关闭账号</text>
+<text x="250" y="212" font-size="16" font-weight="700" fill="#1f2d3d">先删掉所有服务再关</text>
+<text x="520" y="212" font-size="15" fill="#4a5563">关了不能恢复，余额不退</text>
+<text x="440" y="282" text-anchor="middle" font-size="13" fill="#8a94a3">示意图。按小时计费、最少 1 小时；每月 1 日出上个月的账单。出处见仓库 data/sources.csv。</text></svg>

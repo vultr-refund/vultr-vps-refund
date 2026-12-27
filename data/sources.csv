@@ -1,0 +1,18 @@
+编号,说法,出处标题,网址,核对关键词
+1,服务不退款，付过的钱是最终的，余额和赠金都不退,What Is Vultr's Refund Policy?,https://docs.vultr.com/support/platform/billing/what-is-vultrs-refund-policy,does not offer refunds
+2,账单问题（比如扣错钱）开工单处理,What Is Vultr's Refund Policy?,https://docs.vultr.com/support/platform/billing/what-is-vultrs-refund-policy,support ticket
+3,关机（Stop）照样计费，删除（Destroy）才停,Are Stopped Instances Still Billed on Vultr?,https://docs.vultr.com/support/platform/billing/are-stopped-instances-still-billed-on-vultr,destroy the instance
+4,按小时计费，最少 1 小时；普通服务器每月最多算 672 小时，GPU 和 VX1 按 730 小时模型,How Am I Billed for My Servers?,https://docs.vultr.com/support/platform/billing/how-am-i-billed-for-my-servers,672 hours
+5,每月 1 日出上个月的账单,How Am I Billed for My Servers?,https://docs.vultr.com/support/platform/billing/how-am-i-billed-for-my-servers,1st of each month
+6,账单上有没想到的费用：先看账单历史，常见原因是还在跑的服务、关机没删、超流量,Why Do I See an Unexpected Charge on My Invoice?,https://docs.vultr.com/support/platform/billing/why-do-i-see-an-unexpected-charge-on-my-invoice,Billing History
+7,付款方式：信用卡和借记卡（Visa、Mastercard、美国运通、Discover、JCB）、PayPal、支付宝、银联、加密货币（BitPay）,What Payment Methods Do You Accept?,https://docs.vultr.com/support/platform/billing/what-payment-methods-do-you-accept,Alipay
+8,开服务器前必须加一种付款方式，用来核实身份、防滥用,Why Do I Need to Enter a Payment Method?,https://docs.vultr.com/support/platform/billing/why-do-i-need-to-enter-a-payment-method,valid payment method
+9,支付宝充值：Billing 下 Make a Payment → Alipay → 选金额 → Pay with Alipay,How to Make Vultr Account Payments,https://docs.vultr.com/platform/billing/make-account-payments,Pay with Alipay
+10,信用卡可以只绑卡、$0.00 充值,How to Make Vultr Account Payments,https://docs.vultr.com/platform/billing/make-account-payments,$0.00 deposit
+11,加密货币充值前要先用信用卡或 PayPal 付过款，加密货币充值不退,How to Make Vultr Account Payments,https://docs.vultr.com/platform/billing/make-account-payments,non-refundable
+12,绑卡时的小额扣款是预授权，不是真扣，过几个工作日银行自动释放,Why Is There a Small Charge After Adding a Credit Card?,https://docs.vultr.com/support/platform/billing/why-is-there-a-small-charge-after-adding-credit-card,authorization hold
+13,付款方式可以存多个，新加的自动成为默认；删除在 Billing 页卡片旁的菜单里,How Can I Manage My Payment Methods?,https://docs.vultr.com/support/platform/billing/how-can-i-manage-my-payment-methods,default
+14,账单付不了可能被暂停或终止服务，补交后多数情况自动恢复,What If I'm Unable to Pay My Invoice?,https://docs.vultr.com/support/platform/billing/what-if-im-unable-to-pay-my-invoice,suspend
+15,关闭账号：先删掉所有服务，再在注销页或开工单（Account Cancellation）关闭，关闭后不能恢复,Can I Delete or Close My Vultr Account?,https://docs.vultr.com/support/platform/profile/can-i-delete-or-close-my-vultr-account,Account Cancellation
+16,快照每 GB 每月 $0.05,Does Vultr Charge for Stored Snapshots?,https://docs.vultr.com/support/platform/billing/does-vultr-charge-for-stored-snapshots,0.05
+17,充值页还能选电汇和礼品码,How to Make Vultr Account Payments,https://docs.vultr.com/platform/billing/make-account-payments,gift code
